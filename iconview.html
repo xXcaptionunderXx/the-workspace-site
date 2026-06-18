@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>icon</title>
+  <style>
+    html, body { margin:0; padding:0; height:100%; overflow:hidden; }
+    .bg {
+      position:fixed; inset:0;
+      background:linear-gradient(180deg, rgb(180,80,42), rgb(150,58,28));
+      display:flex; align-items:center; justify-content:center;
+    }
+    .frame { position:fixed; inset:7vmin; border:0.55vmin solid #faf8f3; border-radius:6vmin; }
+    .w {
+      font-family:"Segoe UI", system-ui, -apple-system, sans-serif;
+      font-weight:800; color:#faf8f3; font-size:58vmin; line-height:1;
+      transform:translateY(-2vmin);
+    }
+    .dot {
+      position:fixed; left:50%; top:80%;
+      width:1.8vmin; height:1.8vmin; background:#faf8f3; border-radius:50%;
+      transform:translate(-50%,-50%);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"><span class="w">W</span></div>
+  <div class="frame"></div>
+  <div class="dot"></div>
+</body>
+</html>
